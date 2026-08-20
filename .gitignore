@@ -1,0 +1,29 @@
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Data (Penting: Jangan pernah mengunggah data mentah ke Git!)
+data/raw/
+data/interim/
+data/processed/
+
+# Models
+models/*.pkl
+models/*.h5
+
+# Reports
+reports/figures/*
+
+# Output
+submission.csv
